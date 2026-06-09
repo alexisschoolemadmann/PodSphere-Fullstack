@@ -1,0 +1,316 @@
+{
+  "episodes": [
+    {
+      "id": "e1",
+      "podcast": "Syntax",
+      "title": "React Server Components",
+      "duration": "45:12",
+      "featured": true,
+      "status": "Published",
+      "summary": "A great episode on RSC.",
+      "category": "Technology",
+      "tags": [
+        "React",
+        "Web"
+      ],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "podcast": "Planet Money",
+      "title": "The Inflation Reduction Act",
+      "duration": "22:04",
+      "featured": true,
+      "status": "Published",
+      "summary": "Economy explained.",
+      "category": "Business",
+      "tags": [
+        "Economy"
+      ],
+      "aiHighlights": []
+    },
+    {
+      "id": "imported_1780931036585_0",
+      "podcast": "Lex Fridman Podcast",
+      "coverUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/artwork_3000-230.png",
+      "title": "#497 – Biggest Mysteries in Physics: Antimatter, Dark Energy & ToE – Don Lincoln",
+      "duration": "3:01:52",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_don_lincoln.mp3",
+      "featured": true,
+      "status": "Published",
+      "summary": "Don Lincoln is a particle physicist at Fermilab who has spent decades working at the frontiers of high energy physics.\nhttps://lexfridman.com/sponsors/ep497-sc\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nhttps://facebook.com/Dr.Don.Lincoln/\nhttps://drdonlincoln.com/\nhttps://bit.ly/4nHeNiF\nhttps://bit.ly/3PCIW67\nhttps://x.com/DrDonLincoln\nhttps://amzn.to/4uYbkOZ\nhttps://shop.thegreatcourses.com/don-lincoln\nhttps://adbl.co/4wGioRV\nhttps://www.youtube.com/fermilab\nhttps://www.fnal.gov/\nhttps://x.com/fermilab\nSPONSORS:\nUpwork: Platform for hiring freelancers.\nhttps://upwork.com/lex\nLarridin: Measure AI adoption in your business.\nhttps://larridin.com\nFin: AI agent for customer service.\nhttps://fin.ai/lex\nLMNT: Zero-sugar electrolyte drink mix.\nhttps://drinkLMNT.com/lex\nShopify: Sell stuff online.\nhttps://shopify.com/lex\nPerplexity: AI-powered answer engine.\nhttps://perplexity.ai/\nOUTLINE:\nPODCAST LINKS:\nhttps://lexfridman.com/podcast\nhttps://apple.co/2lwqZIr\nhttps://spoti.fi/2nEwCF8\nhttps://lexfridman.com/feed/podcast/\nhttps://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\nhttps://www.youtube.com/lexclips",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780931036585_1",
+      "podcast": "Lex Fridman Podcast",
+      "coverUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/artwork_3000-230.png",
+      "title": "#496 – FFmpeg: The Incredible Technology Behind Video on the Internet",
+      "duration": "4:23:41",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_ffmpeg.mp3",
+      "featured": true,
+      "status": "Published",
+      "summary": "Jean-Baptiste Kempf is lead developer of VLC and president of VideoLAN. Kieran Kunhya is a longtime FFmpeg contributor, codec engineer, and the person behind the now-infamous FFmpeg account on X.\nhttps://lexfridman.com/sponsors/ep496-sc\nTranscript:\nhttps://lexfridman.com/ffmpeg-transcript\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nhttps://x.com/FFmpeg\nhttps://ffmpeg.org/\nhttps://www.videolan.org/\nhttps://x.com/videolan\nhttps://jbkempf.com/\nhttps://www.linkedin.com/in/jbkempf/\nhttps://github.com/jbkempf\nhttps://x.com/kierank_\nhttps://bit.ly/3OORhmC\nhttps://github.com/kierank\nSPONSORS:\nLarridin: Measure AI adoption in your business.\nhttps://larridin.com\nBlitzy: AI agent for large enterprise codebases.\nhttps://blitzy.com/lex\nBetterHelp: Online therapy and counseling.\nhttps://betterhelp.com/lex\nFin: AI agent for customer service.\nhttps://fin.ai/lex\nLMNT: Zero-sugar electrolyte drink mix.\nhttps://drinkLMNT.com/lex\nPerplexity: AI-powered answer engine.\nhttps://perplexity.ai/\nOUTLINE:\n(00:00) – Introduction\n(03:00) – Sponsors, Comments, and Reflections\n(10:48) – Weirdest things VLC opens\n(15:12) – How video playback works\n(24:33) – Video codecs and containers\n(35:20) – FFmpeg explained\n(56:20) – Linus Torvalds\n(1:00:59) – Turning down millions to keep VLC ad-free\n(1:15:17) – FFmpeg & Google drama\n(1:34:31) – FFmpeg developers\n(1:41:08) – VLC and FFmpeg\n(1:45:42) – History of FFmpeg\n(1:48:59) – Reverse engineering codecs\n(2:02:14) – FFmpeg testing\n(2:06:21) – Assembly code (handwritten)\n(2:30:39) – Rust programming language\n(2:39:55) – FFmpeg and Libav fork\n(2:48:17) – Open source burnout\n(2:56:04) – x264 and internet video\n(3:09:20) – Video compression basics\n(3:16:17) – CIA and fake VLC\n(3:26:52) – Ultra low latency streaming\n(3:44:20) – AV2 codec and video patents\n(3:54:12) – VLC backdoors\n(4:04:27) – Video archiving\n(4:11:04) – Future of FFmpeg and VLC",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780931036585_2",
+      "podcast": "Lex Fridman Podcast",
+      "coverUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/artwork_3000-230.png",
+      "title": "#495 – Vikings, Ragnar, Berserkers, Valhalla & the Warriors of the Viking Age",
+      "duration": "2:09:56",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_lars_brownworth.mp3",
+      "featured": false,
+      "status": "Published",
+      "summary": "Lars Brownworth is a historian, teacher, podcaster, and author specializing in Viking history, medieval Europe, and the Byzantine Empire.\nhttps://lexfridman.com/sponsors/ep495-sc\nTranscript:\nhttps://lexfridman.com/lars-brownworth-transcript\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nhttps://larsbrownworth.com/\nhttps://www.amazon.com/Sea-Wolves-History-Vikings/dp/1909979120\nhttps://amzn.to/4sHY0xw\nhttps://12byzantinerulers.com/\nhttps://apple.co/4sgSxNi\nSPONSORS:\nLarridin: Measure AI adoption in your business.\nhttps://larridin.com\nBetterHelp: Online therapy and counseling.\nhttps://betterhelp.com/lex\nLMNT: Zero-sugar electrolyte drink mix.\nhttps://drinkLMNT.com/lex\nFin: AI agent for customer service.\nhttps://fin.ai/lex\nShopify: Sell stuff online.\nhttps://shopify.com/lex\nPerplexity: AI-powered answer engine.\nhttps://perplexity.ai/\nOUTLINE:\nPODCAST LINKS:\nhttps://lexfridman.com/podcast\nhttps://apple.co/2lwqZIr\nhttps://spoti.fi/2nEwCF8\nhttps://lexfridman.com/feed/podcast/\nhttps://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\nhttps://www.youtube.com/lexclips",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780931036585_3",
+      "podcast": "Lex Fridman Podcast",
+      "coverUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/artwork_3000-230.png",
+      "title": "#494 – Jensen Huang: NVIDIA – The $4 Trillion Company & the AI Revolution",
+      "duration": "00:00",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_jensen_huang.mp3",
+      "featured": false,
+      "status": "Published",
+      "summary": "Jensen Huang is the co-founder and CEO of NVIDIA, the world’s most valuable company and the engine powering the AI computing revolution.\nhttps://lexfridman.com/sponsors/ep494-sc\nTranscript:\nhttps://lexfridman.com/jensen-huang-transcript\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nhttps://nvidia.com\nhttps://x.com/nvidia\nhttps://x.com/NVIDIAAI\nhttps://youtube.com/@nvidia\nhttps://www.instagram.com/nvidia/\nhttps://www.linkedin.com/company/nvidia/\nhttps://www.facebook.com/NVIDIA/\nhttps://github.com/NVIDIA\nhttps://developer.nvidia.com/nemotron\nSPONSORS:\nPerplexity: AI-powered answer engine.\nhttps://perplexity.ai/\nShopify: Sell stuff online.\nhttps://shopify.com/lex\nLMNT: Zero-sugar electrolyte drink mix.\nhttps://drinkLMNT.com/lex\nFin: AI agent for customer service.\nhttps://fin.ai/lex\nQuo: Phone system (calls, texts, contacts) for businesses.\nhttps://quo.com/lex\nOUTLINE:\nPODCAST LINKS:\nhttps://lexfridman.com/podcast\nhttps://apple.co/2lwqZIr\nhttps://spoti.fi/2nEwCF8\nhttps://lexfridman.com/feed/podcast/\nhttps://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\nhttps://www.youtube.com/lexclips",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780931036585_4",
+      "podcast": "Lex Fridman Podcast",
+      "coverUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/artwork_3000-230.png",
+      "title": "#493 – Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming",
+      "duration": "00:00",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_jeff_kaplan.mp3",
+      "featured": true,
+      "status": "Published",
+      "summary": "Jeff Kaplan is a legendary Blizzard game designer of World of Warcraft and Overwatch, now preparing to launch a new game, The Legend of California, from his new studio Kintsugiyama – available to wishlist on Steam today, with alpha later in March.\nhttps://lexfridman.com/sponsors/ep493-sc\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nhttps://store.steampowered.com/app/2550530/The_Legend_of_California\nhttps://www.kintsugiyama.com/\nSPONSORS:\nFin: AI agent for customer service.\nhttps://fin.ai/lex\nBlitzy: AI agent for large enterprise codebases.\nhttps://blitzy.com/lex\nBetterHelp: Online therapy and counseling.\nhttps://betterhelp.com/lex\nShopify: Sell stuff online.\nhttps://shopify.com/lex\nCodeRabbit: AI-powered code reviews.\nhttps://coderabbit.ai/lex\nPerplexity: AI-powered answer engine.\nhttps://perplexity.ai/\nOUTLINE:\nPODCAST LINKS:\nhttps://lexfridman.com/podcast\nhttps://apple.co/2lwqZIr\nhttps://spoti.fi/2nEwCF8\nhttps://lexfridman.com/feed/podcast/\nhttps://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\nhttps://www.youtube.com/lexclips",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780936098873_0",
+      "podcast": "Planet Money",
+      "coverUrl": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "title": "Why is there a supplement craze if they don’t even work?",
+      "duration": "2094",
+      "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/07d5261f-ee98-4e17-a5ed-eec9dd826c89/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=07d5261f-ee98-4e17-a5ed-eec9dd826c89&feed=hvWWWzRv&t=podcast&e=nx-s1-5847893&p=510289&d=2094&size=33507457",
+      "featured": true,
+      "status": "Published",
+      "summary": "One reason the $70 billion supplement industry is set to double in the next seven years? Lax regulation.\nOn today's show, we tell the story of a century-long battle between the U.S. government and … you, the people, blinded by your love of a magic pill.\nWe’re talking about protein powders, pre-workouts, creatine, stuff for gut health, joint health, vitamin C, turmeric supplements. All that. You might not wanna hear this.\nSources mentioned in the episode:\n\nMarion Nestle, Food Politics\nCatherine Price, Vitamania\n\nSupport:\n\nPlanet Money+\nRead: \n\nOur book: Planet Money: A Guide to the Economic Forces That Shape Your Life \n\nOur weekly longform Planet Money newsletter\nOur weekly Indicator round-up newsletter\nFollow: \n\nInstagram\nTikTok\nYouTube\nFacebook\n\nThis episode was hosted by Sarah Gonzalez and Jane Black. It was produced by Sam Yellowhorse Kesler, edited by Marianne McCune, and fact checked by Sierra Juarez with help with Vito Emanuel. It was engineered by Robert Rodriguez with help from Jimmy Keeley. Alex Goldmark is Planet Money’s executive producer. \nSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.\nNPR Privacy Policy",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780936098873_1",
+      "podcast": "Planet Money",
+      "coverUrl": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "title": "There's no business like dough business",
+      "duration": "1643",
+      "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/d93bd302-5976-4583-98ac-3ebc7799c321/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=d93bd302-5976-4583-98ac-3ebc7799c321&feed=hvWWWzRv&t=podcast&e=nx-s1-5844617&p=510289&d=1643&size=26299751",
+      "featured": true,
+      "status": "Published",
+      "summary": "Have you ever walked around a street, mall, or airport and noticed two or three of the same franchise restaurant within walking distance? Why might one Starbucks or McDonald’s or Wetzel’s Pretzels sometimes be built so close to another? Are they friends or competitors? And how can that possibly be profitable?\nToday’s show is one such example. Our pals at Hyperfixed got a knotty question we just had to help them untangle: Why are there so many Wetzel’s Pretzels so close to one another at the Atlantic Avenue-Barclays Center Station?\nTo find out, Alexi Horowitz-Ghazi followed the dough all the way to the top. His journey led him to a jolly pretzel executive, a franchisee with a deep-fried American dream, and a brush with mall security.\nSupport:\n\nPlanet Money+\nRead: \n\nOur book: Planet Money: A Guide to the Economic Forces That Shape Your Life \nOur weekly longform Planet Money newsletter\nOur weekly Indicator round-up newsletter\nFollow: \n\nInstagram\nTikTok\nYouTube\nFacebook\n\nThis episode was hosted by Alex Goldman and Alexi Horowitz-Ghazi. Hyperfixed is produced and edited by Emma Courtland, Amor Yates, Sari Soffer Sukenik and Tori Dominguez Peak.  The music is by the mysterious Breakmaster Cylinder and Alex Goldman. It was engineered by Tony Williams. Fact checking by Naomi Barr. The Planet Money version was produced by Sam Yellowhorse Kesler and edited by Jess Jiang. It was engineered by Robert Rodriguez. Alex Goldmark is Planet Money’s executive producer. \nSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.\nNPR Privacy Policy",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780936098873_2",
+      "podcast": "Planet Money",
+      "coverUrl": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "title": "The sneaky way companies get new chemicals into our food",
+      "duration": "2141",
+      "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9badf7b4-5d50-4584-8410-c616ac8e0b77/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9badf7b4-5d50-4584-8410-c616ac8e0b77&feed=hvWWWzRv&t=podcast&e=nx-s1-5836552&p=510289&d=2141&size=34262710",
+      "featured": false,
+      "status": "Pending",
+      "summary": "99% of chemicals in our food right now were added without FDA approval. Many were added in secret, through a sneaky loophole built into the 1958 Food Additives Amendment.\nIt was supposed to require FDA approval for new additives. But food companies and chemical makers found a workaround. And the FDA formally okayed the loophole in the 90s — in the process bringing attention to a loophole to the loophole.\nThe FDA has essentially admitted it doesn’t have the capacity to verify the safety of new food chemicals. So they leave it up to food companies and chemical makers to declare their brand new chemicals are safe. These chemicals are used in everything from chocolate and smoked fish, to tea bags, protein drinks, popcorn, and seeds.\nSo, how’d the loophole get there, and what does it tell us about the priority the U.S. places on safety versus speed and innovation? And, how much can one lawyer do about it?\nLive show tour and book info. / Subscribe to Planet Money+\nListen free: Apple Podcasts, Spotify, the NPR app or anywhere you get podcasts.\nFacebook / Instagram / TikTok / Our weekly Newsletter.\nThis episode was hosted by Sarah Gonzalez, produced by Sam Yellowhorse Kesler, edited by Jess Jiang, fact checked by Sierra Juarez, and engineered by Robert Rodrguez with help from Kwesi Lee. Alex Goldmark is Planet Money’s executive producer.  \nSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.\nNPR Privacy Policy",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780936098873_3",
+      "podcast": "Planet Money",
+      "coverUrl": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "title": "The leaked tapes that show how the rich avoid taxes",
+      "duration": "1579",
+      "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/47ae5ef1-886e-4b84-9f88-3a4362d00d84/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=47ae5ef1-886e-4b84-9f88-3a4362d00d84&feed=hvWWWzRv&t=podcast&e=nx-s1-5835164&p=510289&d=1579&size=25272408",
+      "featured": false,
+      "status": "Pending",
+      "summary": "Tax avoidance -- that is, legally reducing your tax bill -- is as American as apple pie. But the line between tax avoidance and tax evasion is often a grey one. \nOn today’s show, a collaboration with Tax Notes, we listen in on the secret tapes that show how the wealthiest Americans avoid taxes. \nWe trace the lifecycle of a tax loophole: how it was born (in Malta), how it grew, how the Feds cracked down, and how the industry came to its rescue -- with the help of one high-ranking Trump administration official.  \nSupport:\n\nPlanet Money+\nRead: \n\nOur book: Planet Money: A Guide to the Economic Forces That Shape Your Life \nOur weekly longform Planet Money newsletter\nOur weekly Indicator round-up newsletter\nFollow: \n\nInstagram\nTikTok\nYouTube\nFacebook\n\nThis episode was produced by Luis Gallo and Emma Peaslee and edited by Marianne McCune. It was fact-checked by Sierra Juarez and engineered by Cena Loffredo and Robert Rodriguez. Alex Goldmark is Planet Money’s executive producer.\nSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.\nNPR Privacy Policy",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    },
+    {
+      "id": "imported_1780936098873_4",
+      "podcast": "Planet Money",
+      "coverUrl": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "title": "The giant factory town that might be a giant mistake",
+      "duration": "1618",
+      "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/3d7dbfe9-0e1c-4db6-a672-d7a3829dfd2e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=3d7dbfe9-0e1c-4db6-a672-d7a3829dfd2e&feed=hvWWWzRv&t=podcast&e=nx-s1-5831786&p=510289&d=1618&size=25903944",
+      "featured": false,
+      "status": "Pending",
+      "summary": "How does a poor country become a rich country? There's a simple blueprint — or at least, that's what many economists used to believe. But over the years, a lot of rapidly developing economies have stalled out. These countries aren't poor anymore, but they're not rich either. They're stuck in the middle. The World Bank calls this problem the \"middle income trap.\"\nAnd if there's a poster child for the middle income trap, many would point to Brazil. For a time, Brazil had one of the fastest growing economies in the world. On today's show, we head to Brazil to understand why the old blueprint for economic development might not work so well anymore.\nThe story starts in the Amazon rainforest. With an audacious plan to industrialize the country as fast as possible.\nSupport:\n\nPlanet Money+\n\nRead: \n\nOur book: Planet Money: A Guide to the Economic Forces That Shape Your Life \nOur weekly longform Planet Money newsletter\nOur weekly Indicator round-up newsletter\n\nFollow: \n\nInstagram\nTikTok\nYouTube\nFacebook\n\nThis episode of Planet Money was hosted by Jeff Guo. It was produced by James Sneed and Luis Gallo. It was edited by Marianne McCune, fact-checked by Sierra Juarez, translation help from Sarah Robbins. It was engineered by Robert Rodriguez and Jimmy Keeley. Alex Goldmark is our executive producer.\nA very, very special thanks to Carrie Kahn and Valdemar Geo from NPR’s Rio bureau. Also to Otaviano Canuto and Denis Minev.\nSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.\nNPR Privacy Policy",
+      "category": "Uncategorized",
+      "tags": [],
+      "aiHighlights": [
+        {
+          "start": "12:15",
+          "end": "13:42",
+          "topic": "Future of Artificial Intelligence",
+          "confidence": "92%"
+        },
+        {
+          "start": "25:00",
+          "end": "27:15",
+          "topic": "Ethics in Machine Learning",
+          "confidence": "88%"
+        }
+      ]
+    }
+  ]
+}

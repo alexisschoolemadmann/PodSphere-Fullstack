@@ -1,0 +1,14 @@
+PODCAST RSS FEEDS FOR TESTING
+-----------------------------
+
+TECH & DEVELOPMENT
+Syntax (Web Development): https://feed.syntax.fm/rss
+Lex Fridman Podcast: https://lexfridman.com/feed/podcast/
+
+NEWS & ECONOMY
+The Daily (New York Times): https://feeds.simplecast.com/54nAGcIl
+NPR Planet Money: https://feeds.npr.org/510289/podcast.xml
+
+SCIENCE & EDUCATION
+TED Radio Hour: https://feeds.npr.org/510298/podcast.xml
+Stuff You Should Know: https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss

@@ -1,0 +1,70 @@
+:root {
+  --bg-color: #F8F6F2;
+  --card-bg: #FFFFFF;
+  --primary: #6B8E7A;
+  --accent: #D7A86E;
+  --text-color: #1F2937;
+  --border-color: #E5E7EB;
+  --ring-color: rgba(107, 142, 122, 0.3);
+}
+
+[data-theme='dark'] {
+  --bg-color: #0F172A;
+  --card-bg: #1E293B;
+  --primary: #38BDF8;
+  --accent: #F59E0B;
+  --text-color: #F8FAFC;
+  --border-color: #334155;
+}
+
+[data-theme='gray'] {
+  --bg-color: #E5E7EB;
+  --card-bg: #F9FAFB;
+  --primary: #4B5563;
+  --text-color: #111827;
+  --border-color: #D1D5DB;
+}
+
+[data-theme='colorful'] {
+  --bg-color: #1A1A2E;
+  --card-bg: #2E2E48;
+  --primary: #8B5CF6;
+  --text-color: #F8FAFC;
+  --border-color: #8B5CF6;
+}
+
+* { box-sizing: border-box; }
+body {
+  background-color: var(--bg-color); color: var(--text-color);
+  font-family: 'Inter', -apple-system, sans-serif;
+  margin: 0; padding: 0;
+}
+.card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 24px; }
+.btn-primary, .btn-secondary { border: none; border-radius: 8px; padding: 10px 20px; font-weight: 600; cursor: pointer; }
+.btn-primary { background-color: var(--primary); color: #fff; }
+.btn-secondary { background-color: transparent; border: 1px solid var(--border-color); color: var(--text-color); }
+
+/* Editor UI */
+.editor-layout { display: flex; height: 100vh; overflow: hidden; }
+.editor-sidebar { width: 280px; border-right: 1px solid var(--border-color); background-color: var(--card-bg); padding: 24px; display: flex; flex-direction: column; }
+.brand { font-size: 20px; font-weight: bold; margin-bottom: 40px; color: var(--primary); }
+.editor-nav ul { list-style: none; padding: 0; margin: 0; }
+.editor-nav li { padding: 12px 16px; margin-bottom: 8px; border-radius: 8px; cursor: pointer; font-weight: 500; display: flex; justify-content: space-between; align-items: center; }
+.editor-nav li:hover { background-color: rgba(0,0,0,0.05); }
+.editor-nav li.active { background-color: rgba(0,0,0,0.05); color: var(--primary); }
+.badge { background-color: var(--primary); color: #fff; padding: 2px 8px; border-radius: 12px; font-size: 12px; }
+
+.editor-main { flex: 1; padding: 40px; overflow-y: auto; }
+.editor-header { margin-bottom: 40px; }
+.editor-header h1 { margin: 0 0 8px 0; }
+.subtitle { color: var(--text-color); opacity: 0.7; margin: 0; }
+
+.review-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 24px; }
+.review-card { display: flex; flex-direction: column; }
+.card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+.card-header h3 { margin: 0; font-size: 18px; }
+.status-badge { background-color: rgba(245, 158, 11, 0.1); color: #F59E0B; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.card-meta { margin: 0 0 12px 0; font-size: 14px; opacity: 0.7; font-weight: 600; }
+.card-summary { margin: 0 0 24px 0; font-size: 14px; line-height: 1.5; flex: 1; }
+.card-actions { display: flex; gap: 12px; }
+.card-actions button { flex: 1; }

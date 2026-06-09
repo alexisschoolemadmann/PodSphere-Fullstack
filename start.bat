@@ -1,0 +1,23 @@
+@echo off
+echo Starting PodSphere Microservices...
+
+echo Starting Public System Backend (MongoDB)...
+start cmd /k "cd public\server && node index.js"
+
+echo Starting Public System Frontend (Vue)...
+start cmd /k "cd public && npm run dev"
+
+echo Starting Admin System Backend (SQLite)...
+start cmd /k "cd admin\server && node index.js"
+
+echo Starting Admin System Frontend (React)...
+start cmd /k "cd admin && npm run dev"
+
+echo Starting Editor System Backend (JSON)...
+start cmd /k "cd editor\server && node index.js"
+
+echo Starting Editor System Frontend (Svelte)...
+start cmd /k "cd editor && npm run dev"
+
+echo All services are starting in separate windows!
+pause

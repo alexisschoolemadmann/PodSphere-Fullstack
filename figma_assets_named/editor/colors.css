@@ -1,0 +1,32 @@
+/* Extracted Color Palette */
+:root {
+
+  --primary: #8B5CF6; 
+  --primary-light: #f0e0f0; 
+  --primary-dark: #7c3aed;
+  
+  /* Light Theme */
+  --bg-color: #fafafa;
+  --sidebar-bg: #ffffff;
+  --card-bg: #ffffff;
+  --text-color: #101010;
+  --text-muted: #808080;
+  --border-color: #f0f0f0;
+  --border-color-hover: #e0e0e0;
+  --player-bg: rgba(255, 255, 255, 0.85);
+  --hero-gradient: linear-gradient(120deg, #f3e8ff 0%, #e9d5ff 100%);
+
+}
+
+:root {
+
+  --bg-color: #F8F6F2;
+  --card-bg: #FFFFFF;
+  --primary: #6B8E7A;
+  --accent: #D7A86E;
+  --text-color: #1F2937;
+  --border-color: #E5E7EB;
+  --ring-color: rgba(107, 142, 122, 0.3);
+
+}
+

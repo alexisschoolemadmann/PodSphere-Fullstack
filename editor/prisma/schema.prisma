@@ -1,0 +1,62 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  role         String   @default("Editor")
+}
+
+model CuratedPodcast {
+  id              String   @id @default(uuid())
+  originalAdminId String   @unique // ID from Admin System
+  title           String
+  summary         String
+  tags            String   // Comma separated or JSON array
+  isFeatured      Boolean  @default(false)
+  status          String   @default("draft") // draft, published
+  episodes        CuratedEpisode[]
+  collections     CollectionItem[]
+}
+
+model CuratedEpisode {
+  id              String         @id @default(uuid())
+  originalAdminId String         @unique // ID from Admin System
+  podcastId       String
+  podcast         CuratedPodcast @relation(fields: [podcastId], references: [id])
+  title           String
+  status          String         @default("hidden") // hidden, published
+  highlights      AiHighlight[]
+}
+
+model Collection {
+  id          String           @id @default(uuid())
+  title       String
+  description String           
+  items       CollectionItem[]
+}
+
+model CollectionItem {
+  id           String         @id @default(uuid())
+  collectionId String
+  collection   Collection     @relation(fields: [collectionId], references: [id])
+  podcastId    String
+  podcast      CuratedPodcast @relation(fields: [podcastId], references: [id])
+}
+
+model AiHighlight {
+  id             String         @id @default(uuid())
+  episodeId      String
+  episode        CuratedEpisode @relation(fields: [episodeId], references: [id])
+  startTime      Int            // in seconds
+  endTime        Int            // in seconds
+  transcriptClip String
+  status         String         @default("pending") // pending, accepted, rejected
+}

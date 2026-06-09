@@ -1,0 +1,55 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  role         String   @default("Admin")
+  createdAt    DateTime @default(now())
+}
+
+model RssFeed {
+  id         String   @id @default(uuid())
+  url        String   @unique
+  status     String   @default("pending") // active, failed, pending
+  lastSynced DateTime?
+  podcasts   RawPodcast[]
+  syncJobs   SyncJob[]
+}
+
+model RawPodcast {
+  id          String   @id @default(uuid())
+  feedId      String
+  feed        RssFeed  @relation(fields: [feedId], references: [id])
+  title       String
+  description String
+  coverUrl    String
+  author      String
+  episodes    RawEpisode[]
+}
+
+model RawEpisode {
+  id            String     @id @default(uuid())
+  podcastId     String
+  podcast       RawPodcast @relation(fields: [podcastId], references: [id])
+  title         String
+  audioUrl      String
+  publishedDate DateTime
+}
+
+model SyncJob {
+  id          String   @id @default(uuid())
+  feedId      String
+  feed        RssFeed  @relation(fields: [feedId], references: [id])
+  status      String   // running, success, failed
+  errorLog    String?
+  startedAt   DateTime @default(now())
+  completedAt DateTime?
+}
